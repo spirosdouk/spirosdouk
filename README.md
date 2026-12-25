@@ -1,6 +1,6 @@
 ## Hi, I'm Spyros 👋
 Full-stack engineer building LLM applications with TypeScript and Python.
-- MSc thesis: a system that turns documents and a 3D model into clickable, sourced hotspots (LightRAG, Gemini, SAM 3, three.js). Demo coming.
+- **MSc thesis (in progress):** connecting documents with 3D heritage models, using RAG and computer vision.
 - [UoC-Assistant](https://github.com/spirosdouk/uoc-assistant): a study planner where Gemini proposes and Python checks the rules.
 - Paper: [LLMs and knowledge graphs, EDBT/ICDT 2026 workshop](https://ceur-ws.org/Vol-4192/TGD-paper6.pdf)
 
